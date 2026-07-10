@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app-shell">
+<section class="dashboard">
+<header class="hero">
+<p class="eyebrow">Live weather</p>
+<h1>Weather Dashboard</h1>
+<p class="subtitle">Search any city to get current conditions from a public REST API.</p>
+</header>
+
+<form id="searchForm" class="search-box" autocomplete="off">
+<label class="sr-only" for="cityInput">Search city</label>
+<input type="text" id="cityInput" placeholder="Enter city name" maxlength="80" required>
+<button id="searchBtn" type="submit">Search</button>
+</form>
+
+<p id="statusMessage" class="status-message" aria-live="polite"></p>
+<div id="weatherCard" class="weather-card" aria-live="polite"></div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
